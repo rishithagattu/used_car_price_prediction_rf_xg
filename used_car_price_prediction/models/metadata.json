@@ -1,0 +1,36 @@
+{
+  "best_model": "xgboost",
+  "metrics": {
+    "random_forest": {
+      "mae": 87490.56341564925,
+      "rmse": 169446.6035464901,
+      "r2": 0.843945307603759
+    },
+    "xgboost": {
+      "mae": 80152.03522448144,
+      "rmse": 152254.08020897512,
+      "r2": 0.874006257675775
+    }
+  },
+  "feature_columns": [
+    "brand",
+    "year",
+    "mileage",
+    "fuel_type",
+    "transmission",
+    "engine_capacity",
+    "ownership_history"
+  ],
+  "resolved_columns": {
+    "brand": "name",
+    "year": "year",
+    "mileage": "km_driven",
+    "fuel_type": "fuel",
+    "transmission": "transmission",
+    "engine_capacity": "engine",
+    "ownership_history": "owner",
+    "price": "selling_price"
+  },
+  "rows_used": 6869,
+  "target": "price"
+}
